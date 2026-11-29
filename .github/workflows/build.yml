@@ -40,9 +40,6 @@ jobs:
           cp -r qube-source/* .
           rm -rf qube-source
 
-      - name: Checkout code
-        uses: actions/checkout@v7
-
       - name: Resolve build parameters
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
